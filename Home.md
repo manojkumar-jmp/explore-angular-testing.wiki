@@ -41,3 +41,42 @@ Welcome to the explore-angular-testing wiki!
 ![image](https://github.com/user-attachments/assets/31e32d00-c078-4076-ba25-0b0b76c1dbee)
 
 ![image](https://github.com/user-attachments/assets/e6f8f849-48f4-4930-a412-b813a3684166)
+
+![image](https://github.com/user-attachments/assets/aba2a328-f719-44da-a0ad-f162a10b1d88)
+
+![image](https://github.com/user-attachments/assets/8cba24e3-4b8a-4d9b-9225-0faccbb5293f)
+
+TestBed" is a central utility used to configure and initialize a testing environment for your components and services, essentially creating a simulated Angular module to test against, while "fixture" is a wrapper around a specific component instance within the TestBed, providing access to interact with its template and DOM elements during a test.
+
+ComponentFixture provides methods like detectChanges() which runs change detection on the component, debugElement and nativeElement which are used to access the component's template, and whenStable() which is used to wait for asynchronous activities to complete before running tests.
+
+![image](https://github.com/user-attachments/assets/f6dbf053-e0ed-4bf5-9b3d-ddad48dd6a5c)
+
+![image](https://github.com/user-attachments/assets/91f488a9-1e4f-4f7e-afd7-eef8d8bfa89a)
+
+- TestBed.override: The TestBed.override method allows you to override the configuration of a module or component for the purpose of testing. This is often used to change the providers of a component, or to add a spy on a service.
+
+- TestBed.get: TestBed.get method is used to get the instance of a service or component that has been created by the TestBed. This allows you to access the methods and properties of the service or component for the purpose of testing.
+
+- TestBed.inject: TestBed.inject method is used to get the instance of a service or component that has been created by the TestBed. This allows you to access the methods and properties of the service or component for the purpose of testing.
+
+- TestBed.compileComponents() : TestBed.compileComponents() method is used to compile the components after the configureTestingModule is called.
+
+- DebugElement: DebugElement is a testing-specific wrapper around a DOM element. It allows you to interact with the element's properties and trigger events in the same way that you would interact with a real element in the browser.
+
+- Fixture.whenStable(): whenStable method is used to wait for all the asynchronous activities to complete before running the test.
+
+- Fixture.detectChanges(): detectChanges method is used to run change detection on the component and update the view with the latest data.
+
+- Fixture.debugElement.query(By.css()): debugElement.query method is used to query for elements in the component's template.
+
+- Fixture.debugElement.injector: debugElement.injector is used to get the Injector associated with a specific debug element. It can be used to retrieve instances of services that are provided to the component.
+
+![image](https://github.com/user-attachments/assets/432a61fb-105f-4ce9-84f2-5e50e1c69c83)
+
+- spyOn: The spyOn function is used to create a spy on a function that is called within the code being tested. This is useful for testing that a function is called with the correct arguments, or for testing that a function is called a certain number of times.
+
+- Mocks: Mocks are objects that mimic the behavior of real objects in order to test the code that depends on them. In Angular, mocks are often used to replace services that are called by the component or directive being tested.
+
+![image](https://github.com/user-attachments/assets/64653143-bb18-427e-b602-3fc87450cfa6)
+
