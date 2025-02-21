@@ -80,3 +80,5 @@ ComponentFixture provides methods like detectChanges() which runs change detecti
 
 ![image](https://github.com/user-attachments/assets/64653143-bb18-427e-b602-3fc87450cfa6)
 
+![image](https://github.com/user-attachments/assets/7681a32c-df57-444b-850c-907faebe907d)
+
