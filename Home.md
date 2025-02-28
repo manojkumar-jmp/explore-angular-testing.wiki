@@ -82,3 +82,53 @@ ComponentFixture provides methods like detectChanges() which runs change detecti
 
 ![image](https://github.com/user-attachments/assets/7681a32c-df57-444b-850c-907faebe907d)
 
+![image](https://github.com/user-attachments/assets/e974d120-367c-4e37-a993-351024ee2506)
+
+![image](https://github.com/user-attachments/assets/5f070e7d-afa6-41a9-976c-a46bbabaf675)
+
+![image](https://github.com/user-attachments/assets/258cc271-aa5d-4a3e-a076-891569a49bd5)
+
+-  Unit test on ngClass and ngStyle Binding
+-  Unit test on Attribute Binding 
+-  Unit test on event Binding
+
+- WhenStable, Async Test and twoWay data binding unit test
+
+![image](https://github.com/user-attachments/assets/18397a29-68b1-4646-bd88-0b2ade0fd1bf)
+
+![image](https://github.com/user-attachments/assets/79f83ec9-ce20-42da-a795-1b3b106c3874)
+
+![image](https://github.com/user-attachments/assets/5220659f-ef95-4e0e-b9fd-495f00109370)
+
+- Unit Testing on Conditional Rendering (If condition) 
+- Angular Unit test on ngSwitch
+- Angular unit test on ngFor 
+
+![image](https://github.com/user-attachments/assets/52cad85b-cd9d-4bc7-8f9f-cdfa98e851e9)
+![image](https://github.com/user-attachments/assets/9379f6a7-1bdb-428d-aa50-4254c23c90bd)
+
+![image](https://github.com/user-attachments/assets/f5825510-3881-4a71-a2a0-185e9d00528f)
+
+- Angular Unit test case on input output directive 
+![image](https://github.com/user-attachments/assets/2cd57407-4e63-4f7f-a1dc-cfb58c170b21)
+
+![image](https://github.com/user-attachments/assets/89e6d6b9-d40d-40b8-a457-460caa28aff2)
+
+![image](https://github.com/user-attachments/assets/5566f1eb-2d79-4a07-aaa5-79138dec6414)
+
+![image](https://github.com/user-attachments/assets/9907e7ed-1743-4323-ab61-46a1cf9f4b2d)
+
+![image](https://github.com/user-attachments/assets/cdfe5d73-e904-43eb-ab32-e903828de71b)
+
+![image](https://github.com/user-attachments/assets/b349a8cb-3e07-46b4-be3e-17b47c6e2612)
+
+![image](https://github.com/user-attachments/assets/96e428a3-65ba-4b6e-b9db-d9dbdd927984)
+
+- Angular Unit test case for Subscribe method 
+- CreateSpy , createSpyObj and spyOn in angular unit test
+
+![image](https://github.com/user-attachments/assets/a700c72a-55d6-4bcd-aa9c-98ba4d879d2b)
+![image](https://github.com/user-attachments/assets/f6a62c1b-6521-4ffc-ba28-285ef833440e)
+
+![image](https://github.com/user-attachments/assets/46d71e12-de71-4a87-8f7e-e9c600edfcb9)
+
